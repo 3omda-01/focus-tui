@@ -107,7 +107,3 @@ sound_enabled = false
 - **Kitty** — uses your terminal's default colors
 
 Cycle with `T` on the Settings screen.
-
-## License
-
-MIT
