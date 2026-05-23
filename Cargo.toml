@@ -1,0 +1,50 @@
+[package]
+name = "focus-tui"
+version = "0.1.0"
+edition = "2021"
+description = "A modern terminal-based focus and productivity app using the Pomodoro technique"
+authors = ["korsi"]
+
+[dependencies]
+# TUI framework
+ratatui = "0.29"
+crossterm = { version = "0.28", features = ["event-stream"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+toml_edit = "0.22"
+
+# Date/time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Input handling
+tui-input = "0.11"
+
+# CLI args
+clap = { version = "4", features = ["derive"] }
+
+# Error handling
+color-eyre = "0.6"
+thiserror = "2"
+anyhow = "1"
+
+# Local storage
+dirs = "6"
+
+# Random (for motivation quotes)
+rand = "0.9"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# UUID for IDs
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Async trait support
+async-trait = "0.1"
