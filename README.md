@@ -1,6 +1,10 @@
 # Focus TUI
 
 A modern terminal-based focus and productivity app built with Rust, Ratatui, and Crossterm. Implements the Pomodoro technique with a daily goal system, persistent tracking, and a modular plugin architecture.
+##Screenshots
+<img width="1311" height="689" alt="image" src="https://github.com/user-attachments/assets/f66823a2-2007-4950-923d-ac47b6f89792" />
+<img width="1318" height="681" alt="image" src="https://github.com/user-attachments/assets/fb77745b-047f-4582-9ac2-8795c09d826b" />
+<img width="1325" height="696" alt="image" src="https://github.com/user-attachments/assets/e575bccb-d9d4-4848-8762-b13b8f11e306" />
 
 ## Features
 
